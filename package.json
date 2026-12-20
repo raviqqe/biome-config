@@ -9,7 +9,7 @@
     "provenance": true
   },
   "scripts": {
-    "test": "biome check"
+    "test": "biome check --error-on-warnings"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.3"
